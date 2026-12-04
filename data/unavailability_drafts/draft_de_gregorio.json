@@ -114,12 +114,32 @@
           "2027-01-17",
           "Ferie",
           ""
+        ],
+        [
+          "2027-01-19",
+          "Diurno",
+          "AMB SCOMPENSO"
+        ],
+        [
+          "2027-01-21",
+          "Diurno",
+          "DIDATTICA E ALPI"
+        ],
+        [
+          "2027-01-26",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-28",
+          "Tutto il giorno",
+          "ESAMI E ALPI"
         ]
       ],
       "pref_base_signature": [],
       "pref_entries": [],
       "session_id": "f0f6772f-2636-4c80-a719-c509797c246f",
-      "updated_at": "2026-12-04T14:36:18Z"
+      "updated_at": "2026-12-04T14:38:19Z"
     }
   },
   "schema_version": 1
