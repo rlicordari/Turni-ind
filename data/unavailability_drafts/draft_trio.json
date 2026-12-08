@@ -37,7 +37,7 @@
         ],
         [
           "2027-01-12",
-          "Mattina",
+          "Diurno",
           ""
         ],
         [
@@ -61,15 +61,55 @@
           ""
         ],
         [
+          "2027-01-19",
+          "Notte",
+          ""
+        ],
+        [
+          "2027-01-19",
+          "Pomeriggio",
+          ""
+        ],
+        [
+          "2027-01-22",
+          "Notte",
+          ""
+        ],
+        [
+          "2027-01-22",
+          "Pomeriggio",
+          ""
+        ],
+        [
           "2027-01-25",
           "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-26",
+          "Notte",
+          ""
+        ],
+        [
+          "2027-01-26",
+          "Pomeriggio",
+          ""
+        ],
+        [
+          "2027-01-29",
+          "Notte",
+          ""
+        ],
+        [
+          "2027-01-29",
+          "Pomeriggio",
           ""
         ]
       ],
       "pref_base_signature": [],
       "pref_entries": [],
       "session_id": "bf1be2b4-82ea-4f6a-a62b-b598fcd87e49",
-      "updated_at": "2026-12-08T11:58:02Z"
+      "updated_at": "2026-12-08T11:59:41Z"
     }
   },
   "schema_version": 1
