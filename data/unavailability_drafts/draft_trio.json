@@ -42,7 +42,12 @@
         ],
         [
           "2027-01-15",
-          "Tutto il giorno",
+          "Notte",
+          ""
+        ],
+        [
+          "2027-01-15",
+          "Pomeriggio",
           ""
         ],
         [
@@ -63,8 +68,8 @@
       ],
       "pref_base_signature": [],
       "pref_entries": [],
-      "session_id": "e3384f54-493a-43a9-83fa-a24978ce0459",
-      "updated_at": "2026-12-08T11:29:00Z"
+      "session_id": "bf1be2b4-82ea-4f6a-a62b-b598fcd87e49",
+      "updated_at": "2026-12-08T11:58:02Z"
     }
   },
   "schema_version": 1
