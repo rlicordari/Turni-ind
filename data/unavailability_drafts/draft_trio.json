@@ -36,6 +36,11 @@
           ""
         ],
         [
+          "2027-01-12",
+          "Mattina",
+          ""
+        ],
+        [
           "2027-01-18",
           "Tutto il giorno",
           ""
@@ -49,7 +54,7 @@
       "pref_base_signature": [],
       "pref_entries": [],
       "session_id": "e3384f54-493a-43a9-83fa-a24978ce0459",
-      "updated_at": "2026-12-08T11:23:55Z"
+      "updated_at": "2026-12-08T11:24:02Z"
     }
   },
   "schema_version": 1
