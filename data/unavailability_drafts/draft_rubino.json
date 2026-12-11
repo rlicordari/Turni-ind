@@ -3,17 +3,11 @@
   "months": {
     "2027-01": {
       "base_signature": [],
-      "entries": [
-        [
-          "2027-01-01",
-          "Tutto il giorno",
-          ""
-        ]
-      ],
+      "entries": [],
       "pref_base_signature": [],
       "pref_entries": [],
-      "session_id": "90020ee1-78d0-49ee-8561-5580fbf7faf7",
-      "updated_at": "2026-12-07T10:46:18Z"
+      "session_id": "3d9b4801-cc30-4013-8704-9dae133a9df1",
+      "updated_at": "2026-12-11T11:46:22Z"
     }
   },
   "schema_version": 1
