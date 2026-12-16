@@ -136,18 +136,13 @@
           ""
         ],
         [
-          "2027-01-12",
-          "Diurno",
-          "AMB SCOMPENSO"
-        ],
-        [
-          "2027-01-13",
-          "Diurno",
-          "DOCEN"
-        ],
-        [
-          "2027-01-13",
+          "2027-01-11",
           "Mattina",
+          "ESAMI MATTINA"
+        ],
+        [
+          "2027-01-13",
+          "Diurno",
           "DOCEN"
         ],
         [
@@ -230,7 +225,7 @@
         ]
       ],
       "session_id": "c9f5606a-6414-42aa-9a59-980d7d0d3f61",
-      "updated_at": "2026-12-16T12:29:20Z"
+      "updated_at": "2026-12-16T12:30:25Z"
     }
   },
   "schema_version": 1
