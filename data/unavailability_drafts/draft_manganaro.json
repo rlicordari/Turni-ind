@@ -1,5 +1,41 @@
 {
   "doctor": "Manganaro",
-  "months": {},
+  "months": {
+    "2027-01": {
+      "base_signature": [
+        [
+          "2027-01-02",
+          "Pomeriggio",
+          ""
+        ],
+        [
+          "2027-01-03",
+          "Tutto il giorno",
+          ""
+        ]
+      ],
+      "entries": [
+        [
+          "2027-01-02",
+          "Pomeriggio",
+          ""
+        ],
+        [
+          "2027-01-03",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-15",
+          "Tutto il giorno",
+          ""
+        ]
+      ],
+      "pref_base_signature": [],
+      "pref_entries": [],
+      "session_id": "e2eaa6cc-fb05-401d-b89c-a0bca6e4d89e",
+      "updated_at": "2026-12-19T15:21:22Z"
+    }
+  },
   "schema_version": 1
 }
