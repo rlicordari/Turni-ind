@@ -43,12 +43,32 @@
           "2027-01-13",
           "Pomeriggio",
           ""
+        ],
+        [
+          "2027-01-22",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-23",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-24",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-25",
+          "Mattina",
+          ""
         ]
       ],
       "pref_base_signature": [],
       "pref_entries": [],
       "session_id": "4567fd79-98c0-4a60-9733-c2583dbb0194",
-      "updated_at": "2026-12-20T00:41:12Z"
+      "updated_at": "2026-12-20T00:44:20Z"
     }
   },
   "schema_version": 1
