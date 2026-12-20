@@ -1,8 +1,8 @@
 {
   "doctor": "D'Angelo",
-  "salt_b64": "tlFOpWaVuOpDROTIQ7R44g==",
-  "hash_b64": "M+frJ5dPeplfxsmBFDyAOwabY6LeB3/RXD5iZmD+t4Y=",
+  "salt_b64": "Nprx52mkKDaQsg66V1SvDg==",
+  "hash_b64": "FHJ65JB0qRuiQrh4q0gfMCZo12IXFUanbKliGWYv430=",
   "iters": 200000,
-  "pin_updated_at": "2026-11-18T12:21:37Z",
+  "pin_updated_at": "2026-12-20T19:02:48Z",
   "app_build": "2026-10-25-fixed-assignments-v2"
 }
