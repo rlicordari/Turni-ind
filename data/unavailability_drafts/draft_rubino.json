@@ -5,15 +5,40 @@
       "base_signature": [],
       "entries": [
         [
+          "2027-01-08",
+          "Notte",
+          ""
+        ],
+        [
+          "2027-01-08",
+          "Pomeriggio",
+          ""
+        ],
+        [
           "2027-01-09",
           "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-10",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-11",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-12",
+          "Mattina",
           ""
         ]
       ],
       "pref_base_signature": [],
       "pref_entries": [],
       "session_id": "5bb8a3df-c586-4a1f-8b00-1694accafeab",
-      "updated_at": "2026-12-20T00:38:38Z"
+      "updated_at": "2026-12-20T00:38:55Z"
     }
   },
   "schema_version": 1
