@@ -8,5 +8,6 @@ doctor_caps:
   Zito: 10
 receipt_cc_emails:
 - utic@polime.it
-updated_at: '2026-10-15T16:08:45Z'
+auto_close_day: 28
+updated_at: '2026-12-26T08:53:41Z'
 updated_by: admin
