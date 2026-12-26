@@ -41,6 +41,16 @@
           ""
         ],
         [
+          "2027-01-13",
+          "Mattina",
+          ""
+        ],
+        [
+          "2027-01-13",
+          "Pomeriggio",
+          ""
+        ],
+        [
           "2027-01-15",
           "Notte",
           ""
@@ -89,7 +99,7 @@
       "pref_base_signature": [],
       "pref_entries": [],
       "session_id": "1924cc71-9727-493b-a7b1-cdb70afba1eb",
-      "updated_at": "2026-12-26T09:24:55Z"
+      "updated_at": "2026-12-26T09:24:59Z"
     }
   },
   "schema_version": 1
