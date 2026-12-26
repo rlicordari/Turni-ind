@@ -67,17 +67,17 @@
         ],
         [
           "2027-01-19",
+          "Mattina",
+          ""
+        ],
+        [
+          "2027-01-19",
           "Notte",
           ""
         ],
         [
           "2027-01-20",
           "Tutto il giorno",
-          ""
-        ],
-        [
-          "2027-01-21",
-          "Mattina",
           ""
         ],
         [
@@ -130,6 +130,12 @@
           "media"
         ],
         [
+          "2027-01-19",
+          "Notte",
+          "",
+          "media"
+        ],
+        [
           "2027-01-28",
           "Mattina",
           "ablazioni TPSV sala Crea/Allegra",
@@ -137,7 +143,7 @@
         ]
       ],
       "session_id": "1924cc71-9727-493b-a7b1-cdb70afba1eb",
-      "updated_at": "2026-12-26T09:45:57Z"
+      "updated_at": "2026-12-26T09:46:37Z"
     }
   },
   "schema_version": 1
