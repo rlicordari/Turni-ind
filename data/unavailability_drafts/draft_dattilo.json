@@ -1,5 +1,20 @@
 {
   "doctor": "Dattilo",
-  "months": {},
+  "months": {
+    "2027-01": {
+      "base_signature": [],
+      "entries": [
+        [
+          "2027-01-10",
+          "Ferie",
+          ""
+        ]
+      ],
+      "pref_base_signature": [],
+      "pref_entries": [],
+      "session_id": "9c00bfb9-ebb5-4377-baf7-e37e406fa8f4",
+      "updated_at": "2026-12-26T19:23:48Z"
+    }
+  },
   "schema_version": 1
 }
