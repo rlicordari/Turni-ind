@@ -126,11 +126,6 @@
           ""
         ],
         [
-          "2027-01-29",
-          "Tutto il giorno",
-          ""
-        ],
-        [
           "2027-01-30",
           "Notte",
           ""
@@ -168,7 +163,7 @@
         ]
       ],
       "session_id": "1924cc71-9727-493b-a7b1-cdb70afba1eb",
-      "updated_at": "2026-12-26T09:54:18Z"
+      "updated_at": "2026-12-26T10:23:16Z"
     }
   },
   "schema_version": 1
