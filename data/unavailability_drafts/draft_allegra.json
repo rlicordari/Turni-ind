@@ -96,6 +96,16 @@
           ""
         ],
         [
+          "2027-01-30",
+          "Notte",
+          ""
+        ],
+        [
+          "2027-01-30",
+          "Pomeriggio",
+          ""
+        ],
+        [
           "2027-01-31",
           "Tutto il giorno",
           ""
@@ -104,7 +114,7 @@
       "pref_base_signature": [],
       "pref_entries": [],
       "session_id": "1924cc71-9727-493b-a7b1-cdb70afba1eb",
-      "updated_at": "2026-12-26T09:38:27Z"
+      "updated_at": "2026-12-26T09:38:32Z"
     }
   },
   "schema_version": 1
