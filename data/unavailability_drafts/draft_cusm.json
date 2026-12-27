@@ -1,5 +1,86 @@
 {
   "doctor": "Cusmà",
-  "months": {},
+  "months": {
+    "2027-01": {
+      "base_signature": [
+        [
+          "2027-01-01",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-02",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-03",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-04",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-05",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-06",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-07",
+          "Tutto il giorno",
+          ""
+        ]
+      ],
+      "entries": [
+        [
+          "2027-01-01",
+          "Ferie",
+          ""
+        ],
+        [
+          "2027-01-02",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-03",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-04",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-05",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-06",
+          "Tutto il giorno",
+          ""
+        ],
+        [
+          "2027-01-07",
+          "Tutto il giorno",
+          ""
+        ]
+      ],
+      "pref_base_signature": [],
+      "pref_entries": [],
+      "session_id": "8828cbc2-11a3-432a-a299-053634e4c910",
+      "updated_at": "2026-12-27T10:18:48Z"
+    }
+  },
   "schema_version": 1
 }
