@@ -1,5 +1,21 @@
 {
   "doctor": "Crea",
-  "months": {},
+  "months": {
+    "2027-01": {
+      "base_signature": [],
+      "entries": [],
+      "pref_base_signature": [],
+      "pref_entries": [
+        [
+          "2027-01-28",
+          "Mattina",
+          "",
+          "media"
+        ]
+      ],
+      "session_id": "073a2293-2c85-4226-aa3c-82bc81262e66",
+      "updated_at": "2026-12-27T09:34:13Z"
+    }
+  },
   "schema_version": 1
 }
