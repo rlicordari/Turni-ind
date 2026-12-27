@@ -13,19 +13,22 @@
           "2027-01-21",
           "Pomeriggio",
           "Corso Biotronik Polime"
+        ],
+        [
+          "2027-01-27",
+          "Notte",
+          ""
+        ],
+        [
+          "2027-01-28",
+          "Tutto il giorno",
+          "Ablazioni TPSV Proctor CREA ALLEGRA"
         ]
       ],
       "pref_base_signature": [],
-      "pref_entries": [
-        [
-          "2027-01-28",
-          "Mattina",
-          "Ablazione TPSV con Proctor programmata CREA ALLEGRA",
-          "alta"
-        ]
-      ],
+      "pref_entries": [],
       "session_id": "073a2293-2c85-4226-aa3c-82bc81262e66",
-      "updated_at": "2026-12-27T09:36:17Z"
+      "updated_at": "2026-12-27T09:38:20Z"
     }
   },
   "schema_version": 1
