@@ -94,22 +94,12 @@
           "2027-01-23",
           "Pomeriggio",
           ""
-        ],
-        [
-          "2027-01-28",
-          "Notte",
-          ""
-        ],
-        [
-          "2027-01-28",
-          "Pomeriggio",
-          ""
         ]
       ],
       "pref_base_signature": [],
       "pref_entries": [],
-      "session_id": "d16fc1c4-a857-4502-b774-cca9fd20c379",
-      "updated_at": "2026-12-27T13:15:02Z"
+      "session_id": "6f5ff752-c693-4705-a2ec-55c34d9bdb9e",
+      "updated_at": "2026-12-27T15:21:34Z"
     }
   },
   "schema_version": 1
