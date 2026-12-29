@@ -1,4 +1,4 @@
-unavailability_open: true
+unavailability_open: false
 max_unavailability_per_shift: 9
 max_availability_per_shift: 6
 max_weekend_days: 4
@@ -9,5 +9,5 @@ doctor_caps:
 receipt_cc_emails:
 - utic@polime.it
 auto_close_day: 28
-updated_at: '2026-12-26T08:53:41Z'
+updated_at: '2026-12-29T22:35:36Z'
 updated_by: admin
