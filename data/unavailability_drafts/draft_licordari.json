@@ -178,6 +178,51 @@
       ],
       "session_id": "0f7f15c3-dd9a-4ab9-a933-8870a92b4a23",
       "updated_at": "2026-10-16T11:51:39Z"
+    },
+    "2027-01": {
+      "base_signature": [
+        [
+          "2027-01-04",
+          "Pomeriggio",
+          ""
+        ],
+        [
+          "2027-01-07",
+          "Mattina",
+          ""
+        ],
+        [
+          "2027-01-08",
+          "Pomeriggio",
+          ""
+        ]
+      ],
+      "entries": [
+        [
+          "2027-01-04",
+          "Pomeriggio",
+          ""
+        ],
+        [
+          "2027-01-07",
+          "Mattina",
+          ""
+        ],
+        [
+          "2027-01-08",
+          "Pomeriggio",
+          ""
+        ],
+        [
+          "2027-01-23",
+          "Tutto il giorno",
+          ""
+        ]
+      ],
+      "pref_base_signature": [],
+      "pref_entries": [],
+      "session_id": "4d7b317d-9669-422b-bc28-342b81fbc001",
+      "updated_at": "2026-12-30T06:38:51Z"
     }
   },
   "schema_version": 1
