@@ -7,7 +7,7 @@ doctor_caps:
   De Gregorio: 10
   Zito: 10
 receipt_cc_emails: []
-auto_close_day: 28
-manual_open_until: '2027-01-28T00:00:00+01:00'
-updated_at: '2026-12-30T06:41:16Z'
+auto_close_day: 21
+manual_open_until: ''
+updated_at: '2026-12-30T06:42:10Z'
 updated_by: admin
