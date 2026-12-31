@@ -858,7 +858,7 @@
       "reperibilita": false,
       "festivi_diurni": false,
       "festivi_notti": false,
-      "festivi_quota": null,
+      "festivi_quota": 1,
       "no_sabato_diurno": false,
       "esente_weekend_liberi": false,
       "universitario": {
@@ -1058,6 +1058,6 @@
       "fallback": "any"
     }
   },
-  "updated_at": "2026-12-31T16:37:32Z",
+  "updated_at": "2026-12-31T16:37:50Z",
   "updated_by": "admin"
 }
