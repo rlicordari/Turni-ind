@@ -798,7 +798,7 @@
       "active": true,
       "reperibilita": true,
       "festivi_diurni": true,
-      "festivi_notti": true,
+      "festivi_notti": false,
       "festivi_quota": 2,
       "no_sabato_diurno": false,
       "esente_weekend_liberi": false,
@@ -1058,6 +1058,6 @@
       "fallback": "any"
     }
   },
-  "updated_at": "2026-12-31T16:34:05Z",
+  "updated_at": "2026-12-31T16:34:31Z",
   "updated_by": "admin"
 }
