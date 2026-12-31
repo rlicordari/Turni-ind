@@ -4630,5 +4630,2731 @@
       ],
       "days_loaded": 30
     }
+  },
+  "2026-12": {
+    "Allegra": {
+      "_festivi_DE_HI": 2,
+      "_domeniche": 1,
+      "_sabati": 2,
+      "C": {
+        "total": 4,
+        "festivi": 0,
+        "feriali": 4
+      },
+      "E": {
+        "total": 5,
+        "festivi": 1,
+        "feriali": 4
+      },
+      "F": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "G": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "J": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3,
+        "sabati": 0,
+        "domeniche": 0
+      },
+      "K": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "H": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      },
+      "I": {
+        "total": 5,
+        "festivi": 1,
+        "feriali": 4
+      },
+      "V": {
+        "total": 4,
+        "festivi": 0,
+        "feriali": 4
+      },
+      "AB": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "D": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      }
+    },
+    "Grimaldi": {
+      "_festivi_DE_HI": 1,
+      "_domeniche": 1,
+      "_sabati": 1,
+      "D": {
+        "total": 19,
+        "festivi": 1,
+        "feriali": 18
+      },
+      "F": {
+        "total": 7,
+        "festivi": 0,
+        "feriali": 7
+      },
+      "C": {
+        "total": 3,
+        "festivi": 1,
+        "feriali": 2
+      },
+      "E": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      }
+    },
+    "Colarusso": {
+      "_festivi_DE_HI": 0,
+      "_domeniche": 1,
+      "_sabati": 1,
+      "H": {
+        "total": 4,
+        "festivi": 0,
+        "feriali": 4
+      },
+      "T": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "AA": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "Y": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "R": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "K": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "C": {
+        "total": 2,
+        "festivi": 1,
+        "feriali": 1
+      },
+      "I": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "J": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2,
+        "sabati": 1,
+        "domeniche": 0
+      },
+      "S": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "L": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      }
+    },
+    "Dattilo": {
+      "_festivi_DE_HI": 1,
+      "_domeniche": 2,
+      "_sabati": 1,
+      "I": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "V": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "E": {
+        "total": 6,
+        "festivi": 1,
+        "feriali": 5
+      },
+      "F": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "D": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      },
+      "C": {
+        "total": 3,
+        "festivi": 1,
+        "feriali": 2
+      },
+      "J": {
+        "total": 2,
+        "festivi": 1,
+        "feriali": 1,
+        "sabati": 0,
+        "domeniche": 1
+      },
+      "U": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "G": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      }
+    },
+    "Rubino": {
+      "_festivi_DE_HI": 1,
+      "_domeniche": 1,
+      "_sabati": 3,
+      "J": {
+        "total": 3,
+        "festivi": 1,
+        "feriali": 2,
+        "sabati": 1,
+        "domeniche": 0
+      },
+      "I": {
+        "total": 7,
+        "festivi": 1,
+        "feriali": 6
+      },
+      "D": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "F": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "G": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "H": {
+        "total": 6,
+        "festivi": 1,
+        "feriali": 5
+      },
+      "K": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "E": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      }
+    },
+    "Licordari": {
+      "_festivi_DE_HI": 1,
+      "_domeniche": 2,
+      "_sabati": 1,
+      "K": {
+        "total": 4,
+        "festivi": 0,
+        "feriali": 4
+      },
+      "T": {
+        "total": 5,
+        "festivi": 0,
+        "feriali": 5
+      },
+      "Z": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "J": {
+        "total": 2,
+        "festivi": 1,
+        "feriali": 1,
+        "sabati": 0,
+        "domeniche": 1
+      },
+      "C": {
+        "total": 3,
+        "festivi": 1,
+        "feriali": 2
+      },
+      "AA": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "Q": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "H": {
+        "total": 3,
+        "festivi": 1,
+        "feriali": 2
+      },
+      "L": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "R": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "I": {
+        "total": 2,
+        "festivi": 1,
+        "feriali": 1
+      }
+    },
+    "Trio": {
+      "_festivi_DE_HI": 2,
+      "_domeniche": 2,
+      "_sabati": 3,
+      "Q": {
+        "total": 4,
+        "festivi": 0,
+        "feriali": 4
+      },
+      "R": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "L": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "F": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "J": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2,
+        "sabati": 1,
+        "domeniche": 0
+      },
+      "H": {
+        "total": 4,
+        "festivi": 0,
+        "feriali": 4
+      },
+      "C": {
+        "total": 3,
+        "festivi": 1,
+        "feriali": 2
+      },
+      "D": {
+        "total": 2,
+        "festivi": 2,
+        "feriali": 0
+      },
+      "E": {
+        "total": 2,
+        "festivi": 2,
+        "feriali": 0
+      },
+      "K": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "AA": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "T": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      }
+    },
+    "Manganaro": {
+      "_festivi_DE_HI": 2,
+      "_domeniche": 1,
+      "_sabati": 3,
+      "R": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "K": {
+        "total": 4,
+        "festivi": 0,
+        "feriali": 4
+      },
+      "H": {
+        "total": 4,
+        "festivi": 1,
+        "feriali": 3
+      },
+      "Q": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "T": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "AA": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "E": {
+        "total": 4,
+        "festivi": 1,
+        "feriali": 3
+      },
+      "F": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "G": {
+        "total": 6,
+        "festivi": 0,
+        "feriali": 6
+      },
+      "D": {
+        "total": 3,
+        "festivi": 1,
+        "feriali": 2
+      },
+      "I": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      }
+    },
+    "Zito": {
+      "_festivi_DE_HI": 0,
+      "_domeniche": 0,
+      "_sabati": 1,
+      "S": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "Q": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "J": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2,
+        "sabati": 1,
+        "domeniche": 0
+      },
+      "R": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      }
+    },
+    "Pugliatti": {
+      "_festivi_DE_HI": 2,
+      "_domeniche": 1,
+      "_sabati": 1,
+      "W": {
+        "total": 4,
+        "festivi": 0,
+        "feriali": 4
+      },
+      "E": {
+        "total": 3,
+        "festivi": 1,
+        "feriali": 2
+      },
+      "G": {
+        "total": 4,
+        "festivi": 0,
+        "feriali": 4
+      },
+      "C": {
+        "total": 3,
+        "festivi": 1,
+        "feriali": 2
+      },
+      "Q": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "I": {
+        "total": 5,
+        "festivi": 1,
+        "feriali": 4
+      },
+      "D": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      },
+      "J": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2,
+        "sabati": 0,
+        "domeniche": 0
+      },
+      "K": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "H": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      }
+    },
+    "Migliorato": {
+      "_festivi_DE_HI": 1,
+      "_domeniche": 2,
+      "_sabati": 0,
+      "C": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "AC": {
+        "total": 4,
+        "festivi": 0,
+        "feriali": 4
+      },
+      "W": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "H": {
+        "total": 5,
+        "festivi": 1,
+        "feriali": 4
+      },
+      "I": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      },
+      "F": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "E": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "J": {
+        "total": 2,
+        "festivi": 1,
+        "feriali": 1,
+        "sabati": 0,
+        "domeniche": 1
+      }
+    },
+    "Calabrò": {
+      "_festivi_DE_HI": 0,
+      "_domeniche": 0,
+      "_sabati": 0,
+      "F": {
+        "total": 14,
+        "festivi": 0,
+        "feriali": 14
+      },
+      "J": {
+        "total": 2,
+        "festivi": 1,
+        "feriali": 1,
+        "sabati": 0,
+        "domeniche": 0
+      },
+      "D": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "E": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "C": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      }
+    },
+    "Cusmà": {
+      "_festivi_DE_HI": 0,
+      "_domeniche": 1,
+      "_sabati": 1,
+      "H": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "R": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "Q": {
+        "total": 4,
+        "festivi": 0,
+        "feriali": 4
+      },
+      "L": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "J": {
+        "total": 3,
+        "festivi": 2,
+        "feriali": 1,
+        "sabati": 0,
+        "domeniche": 1
+      },
+      "C": {
+        "total": 5,
+        "festivi": 1,
+        "feriali": 4
+      },
+      "E": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "F": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "G": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "I": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "S": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "Z": {
+        "total": 2,
+        "festivi": 0,
+        "feriali": 2
+      },
+      "K": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "T": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      }
+    },
+    "De Gregorio": {
+      "_festivi_DE_HI": 1,
+      "_domeniche": 0,
+      "_sabati": 2,
+      "I": {
+        "total": 4,
+        "festivi": 1,
+        "feriali": 3
+      },
+      "K": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "Z": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "E": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "G": {
+        "total": 3,
+        "festivi": 0,
+        "feriali": 3
+      },
+      "F": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "H": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      }
+    },
+    "_days": {
+      "2026-12-01": {
+        "dow": "Tue",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Allegra"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Allegra"
+          ],
+          "F": [
+            "Grimaldi",
+            "Allegra"
+          ],
+          "G": [
+            "Allegra"
+          ],
+          "H": [
+            "Colarusso"
+          ],
+          "I": [
+            "Dattilo"
+          ],
+          "J": [
+            "Rubino"
+          ],
+          "K": [
+            "Licordari"
+          ],
+          "M": [
+            "Vizzari"
+          ],
+          "O": [
+            "Giusti"
+          ],
+          "Q": [
+            "Trio"
+          ],
+          "R": [
+            "Manganaro"
+          ],
+          "S": [
+            "Zito"
+          ],
+          "T": [
+            "Licordari"
+          ],
+          "W": [
+            "Pugliatti"
+          ]
+        }
+      },
+      "2026-12-02": {
+        "dow": "Wed",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Migliorato"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Pugliatti"
+          ],
+          "F": [
+            "Calabrò"
+          ],
+          "G": [
+            "Pugliatti"
+          ],
+          "H": [
+            "Cusmà"
+          ],
+          "I": [
+            "De Gregorio"
+          ],
+          "J": [
+            "Allegra"
+          ],
+          "K": [
+            "Manganaro"
+          ],
+          "N": [
+            "Giusti"
+          ],
+          "O": [
+            "Vizzari"
+          ],
+          "P": [
+            "Giusti"
+          ],
+          "R": [
+            "Trio"
+          ],
+          "T": [
+            "Colarusso"
+          ],
+          "V": [
+            "Dattilo"
+          ],
+          "Z": [
+            "Licordari"
+          ],
+          "AA": [
+            "Colarusso"
+          ],
+          "AC": [
+            "Migliorato"
+          ]
+        }
+      },
+      "2026-12-03": {
+        "dow": "Thu",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Pugliatti"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Allegra"
+          ],
+          "F": [
+            "Calabrò"
+          ],
+          "G": [
+            "Pugliatti"
+          ],
+          "H": [
+            "Manganaro"
+          ],
+          "I": [
+            "Dattilo"
+          ],
+          "K": [
+            "De Gregorio"
+          ],
+          "L": [
+            "Trio"
+          ],
+          "M": [
+            "Siddique"
+          ],
+          "N": [
+            "Giusti"
+          ],
+          "O": [
+            "Siddique"
+          ],
+          "Q": [
+            "Pugliatti"
+          ],
+          "R": [
+            "Cusmà"
+          ],
+          "W": [
+            "Migliorato"
+          ]
+        }
+      },
+      "2026-12-04": {
+        "dow": "Fri",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Grimaldi"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Pugliatti"
+          ],
+          "F": [
+            "Trio"
+          ],
+          "G": [
+            "Pugliatti"
+          ],
+          "H": [
+            "Migliorato"
+          ],
+          "I": [
+            "Rubino"
+          ],
+          "J": [
+            "Calabrò"
+          ],
+          "K": [
+            "Licordari"
+          ],
+          "M": [
+            "Giusti"
+          ],
+          "N": [
+            "Siddique"
+          ],
+          "O": [
+            "Giusti"
+          ],
+          "Q": [
+            "Manganaro"
+          ],
+          "R": [
+            "Cusmà"
+          ],
+          "T": [
+            "Licordari"
+          ],
+          "V": [
+            "Dattilo Allegra"
+          ],
+          "Z": [
+            "De Gregorio"
+          ]
+        }
+      },
+      "2026-12-05": {
+        "dow": "Sat",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Allegra"
+          ],
+          "D": [
+            "Rubino"
+          ],
+          "E": [
+            "Dattilo"
+          ],
+          "F": [
+            "Rubino",
+            "Dattilo"
+          ],
+          "G": [
+            "Rubino"
+          ],
+          "H": [
+            "Manganaro"
+          ],
+          "I": [
+            "Pugliatti"
+          ],
+          "J": [
+            "Trio"
+          ],
+          "K": [
+            "Allegra"
+          ],
+          "M": [
+            "Vizzari"
+          ],
+          "N": [
+            "Vizzari"
+          ],
+          "O": [
+            "Vizzari"
+          ],
+          "Q": [
+            "Cusmà"
+          ]
+        }
+      },
+      "2026-12-06": {
+        "dow": "Sun",
+        "is_holiday": true,
+        "assignments": {
+          "C": [
+            "Pugliatti"
+          ],
+          "D": [
+            "Pugliatti"
+          ],
+          "E": [
+            "Pugliatti"
+          ],
+          "H": [
+            "Migliorato"
+          ],
+          "I": [
+            "Migliorato"
+          ],
+          "J": [
+            "Licordari"
+          ],
+          "M": [
+            "Vizzari"
+          ],
+          "N": [
+            "Vizzari"
+          ],
+          "O": [
+            "Vizzari"
+          ]
+        }
+      },
+      "2026-12-07": {
+        "dow": "Mon",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Allegra"
+          ],
+          "D": [
+            "Calabrò"
+          ],
+          "E": [
+            "Allegra"
+          ],
+          "F": [
+            "Migliorato"
+          ],
+          "G": [
+            "Allegra"
+          ],
+          "H": [
+            "Trio"
+          ],
+          "I": [
+            "Rubino"
+          ],
+          "J": [
+            "Pugliatti"
+          ],
+          "K": [
+            "Manganaro"
+          ],
+          "L": [
+            "Cusmà"
+          ],
+          "N": [
+            "Vizzari"
+          ],
+          "Q": [
+            "Zito"
+          ],
+          "T": [
+            "Manganaro"
+          ],
+          "V": [
+            "Dattilo"
+          ],
+          "Y": [
+            "Colarusso"
+          ],
+          "AA": [
+            "Manganaro"
+          ]
+        }
+      },
+      "2026-12-08": {
+        "dow": "Tue",
+        "is_holiday": true,
+        "assignments": {
+          "C": [
+            "Licordari"
+          ],
+          "D": [
+            "Dattilo"
+          ],
+          "E": [
+            "Dattilo"
+          ],
+          "H": [
+            "Allegra"
+          ],
+          "I": [
+            "Allegra"
+          ],
+          "J": [
+            "Cusmà"
+          ],
+          "M": [
+            "Giusti"
+          ],
+          "N": [
+            "Giusti"
+          ],
+          "O": [
+            "Giusti"
+          ]
+        }
+      },
+      "2026-12-09": {
+        "dow": "Wed",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Trio"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "De Gregorio"
+          ],
+          "F": [
+            "Calabrò"
+          ],
+          "G": [
+            "De Gregorio"
+          ],
+          "H": [
+            "Rubino"
+          ],
+          "I": [
+            "Allegra"
+          ],
+          "J": [
+            "Giusti"
+          ],
+          "K": [
+            "Pugliatti"
+          ],
+          "L": [
+            "Manganaro Pad F Anticipo"
+          ],
+          "N": [
+            "Vizzari"
+          ],
+          "O": [
+            "Siddique"
+          ],
+          "P": [
+            "Siddique"
+          ],
+          "Q": [
+            "Trio"
+          ],
+          "R": [
+            "Colarusso"
+          ],
+          "T": [
+            "Licordari"
+          ],
+          "AA": [
+            "Licordari"
+          ]
+        }
+      },
+      "2026-12-10": {
+        "dow": "Thu",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Cusmà"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Manganaro"
+          ],
+          "F": [
+            "Grimaldi",
+            "Manganaro"
+          ],
+          "G": [
+            "Manganaro"
+          ],
+          "H": [
+            "Cusmà"
+          ],
+          "I": [
+            "Rubino"
+          ],
+          "J": [
+            "Allegra"
+          ],
+          "K": [
+            "Colarusso"
+          ],
+          "N": [
+            "Siddique"
+          ],
+          "T": [
+            "Colarusso"
+          ]
+        }
+      },
+      "2026-12-11": {
+        "dow": "Fri",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Colarusso"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Cusmà"
+          ],
+          "F": [
+            "Grimaldi",
+            "Cusmà"
+          ],
+          "G": [
+            "Cusmà"
+          ],
+          "H": [
+            "Manganaro"
+          ],
+          "I": [
+            "Colarusso"
+          ],
+          "J": [
+            "Rubino"
+          ],
+          "M": [
+            "Giusti"
+          ],
+          "N": [
+            "Siddique"
+          ],
+          "O": [
+            "Siddique"
+          ]
+        }
+      },
+      "2026-12-12": {
+        "dow": "Sat",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Cusmà"
+          ],
+          "D": [
+            "Manganaro"
+          ],
+          "E": [
+            "Siddique"
+          ],
+          "F": [
+            "Siddique",
+            "Manganaro"
+          ],
+          "G": [
+            "Siddique"
+          ],
+          "H": [
+            "Trio"
+          ],
+          "I": [
+            "Cusmà"
+          ],
+          "J": [
+            "Colarusso"
+          ],
+          "M": [
+            "Giusti"
+          ],
+          "N": [
+            "Giusti"
+          ],
+          "O": [
+            "Giusti"
+          ]
+        }
+      },
+      "2026-12-13": {
+        "dow": "Sun",
+        "is_holiday": true,
+        "assignments": {
+          "C": [
+            "Grimaldi"
+          ],
+          "D": [
+            "Trio"
+          ],
+          "E": [
+            "Trio"
+          ],
+          "H": [
+            "Manganaro"
+          ],
+          "I": [
+            "Manganaro"
+          ],
+          "J": [
+            "Cusmà"
+          ],
+          "M": [
+            "Giusti"
+          ],
+          "N": [
+            "Giusti"
+          ],
+          "O": [
+            "Giusti"
+          ]
+        }
+      },
+      "2026-12-14": {
+        "dow": "Mon",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Migliorato"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Migliorato"
+          ],
+          "F": [
+            "Grimaldi",
+            "Migliorato"
+          ],
+          "G": [
+            "Manganaro"
+          ],
+          "H": [
+            "Rubino"
+          ],
+          "I": [
+            "Pugliatti"
+          ],
+          "J": [
+            "Zito"
+          ],
+          "K": [
+            "Manganaro"
+          ],
+          "M": [
+            "Vizzari"
+          ],
+          "N": [
+            "Giusti"
+          ],
+          "O": [
+            "Vizzari"
+          ],
+          "U": [
+            "Ant 6 Dic"
+          ]
+        }
+      },
+      "2026-12-15": {
+        "dow": "Tue",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Dattilo"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Calabrò"
+          ],
+          "F": [
+            "Grimaldi",
+            "Calabrò"
+          ],
+          "G": [
+            "Manganaro"
+          ],
+          "H": [
+            "Migliorato"
+          ],
+          "I": [
+            "Rubino"
+          ],
+          "J": [
+            "Dattilo"
+          ],
+          "K": [
+            "Allegra"
+          ],
+          "M": [
+            "Giusti"
+          ],
+          "N": [
+            "Siddique"
+          ],
+          "O": [
+            "Giusti"
+          ],
+          "Q": [
+            "Licordari"
+          ],
+          "R": [
+            "Trio"
+          ],
+          "S": [
+            "Cusmà"
+          ],
+          "U": [
+            "Dattilo"
+          ],
+          "W": [
+            "Pugliatti"
+          ]
+        }
+      },
+      "2026-12-16": {
+        "dow": "Wed",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Cusmà"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Dattilo"
+          ],
+          "F": [
+            "Calabrò"
+          ],
+          "G": [
+            "Manganaro"
+          ],
+          "H": [
+            "Licordari"
+          ],
+          "I": [
+            "Pugliatti"
+          ],
+          "J": [
+            "Siddique"
+          ],
+          "K": [
+            "Rubino"
+          ],
+          "N": [
+            "Giusti"
+          ],
+          "Q": [
+            "Trio"
+          ],
+          "R": [
+            "Zito"
+          ],
+          "S": [
+            "Colarusso"
+          ],
+          "V": [
+            "Allegra"
+          ],
+          "Z": [
+            "Cusmà"
+          ],
+          "AC": [
+            "Migliorato"
+          ]
+        }
+      },
+      "2026-12-17": {
+        "dow": "Thu",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Pugliatti"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Manganaro"
+          ],
+          "F": [
+            "Calabrò"
+          ],
+          "G": [
+            "Manganaro"
+          ],
+          "H": [
+            "Colarusso"
+          ],
+          "I": [
+            "Rubino"
+          ],
+          "J": [
+            "Licordari"
+          ],
+          "K": [
+            "Trio"
+          ],
+          "M": [
+            "Giusti"
+          ],
+          "O": [
+            "Giusti"
+          ],
+          "Q": [
+            "Cusmà"
+          ],
+          "R": [
+            "Zito"
+          ],
+          "W": [
+            "Pugliatti"
+          ],
+          "AB": [
+            "Allegra"
+          ]
+        }
+      },
+      "2026-12-18": {
+        "dow": "Fri",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Dattilo"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Manganaro"
+          ],
+          "F": [
+            "Calabrò"
+          ],
+          "G": [
+            "Manganaro"
+          ],
+          "H": [
+            "Trio"
+          ],
+          "I": [
+            "De Gregorio"
+          ],
+          "J": [
+            "Migliorato"
+          ],
+          "K": [
+            "Colarusso"
+          ],
+          "N": [
+            "Siddique"
+          ],
+          "Q": [
+            "Zito"
+          ],
+          "R": [
+            "Cusmà"
+          ],
+          "V": [
+            "Allegra"
+          ],
+          "W": [
+            "Pugliatti"
+          ]
+        }
+      },
+      "2026-12-19": {
+        "dow": "Sat",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Licordari"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "De Gregorio"
+          ],
+          "F": [
+            "Grimaldi",
+            "De Gregorio"
+          ],
+          "G": [
+            "De Gregorio"
+          ],
+          "H": [
+            "Rubino"
+          ],
+          "I": [
+            "Allegra"
+          ],
+          "J": [
+            "Zito"
+          ],
+          "K": [
+            "Cusmà"
+          ],
+          "Q": [
+            "Trio"
+          ],
+          "T": [
+            "Cusmà"
+          ],
+          "Y": [
+            "Colarusso"
+          ]
+        }
+      },
+      "2026-12-20": {
+        "dow": "Sun",
+        "is_holiday": true,
+        "assignments": {
+          "C": [
+            "Colarusso"
+          ],
+          "D": [
+            "Allegra"
+          ],
+          "E": [
+            "Allegra"
+          ],
+          "H": [
+            "Rubino"
+          ],
+          "I": [
+            "Rubino"
+          ],
+          "J": [
+            "Dattilo"
+          ]
+        }
+      },
+      "2026-12-21": {
+        "dow": "Mon",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Migliorato"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Rubino"
+          ],
+          "F": [
+            "Calabrò"
+          ],
+          "G": [
+            "Rubino"
+          ],
+          "H": [
+            "Migliorato"
+          ],
+          "I": [
+            "De Gregorio"
+          ],
+          "J": [
+            "Pugliatti"
+          ],
+          "K": [
+            "Manganaro"
+          ],
+          "L": [
+            "Colarusso"
+          ],
+          "O": [
+            "Siddique"
+          ],
+          "Q": [
+            "Licordari"
+          ],
+          "R": [
+            "Zito"
+          ],
+          "T": [
+            "Manganaro"
+          ],
+          "V": [
+            "Allegra"
+          ],
+          "AA": [
+            "Manganaro"
+          ]
+        }
+      },
+      "2026-12-22": {
+        "dow": "Tue",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Licordari"
+          ],
+          "D": [
+            "Calabrò"
+          ],
+          "E": [
+            "Dattilo"
+          ],
+          "F": [
+            "Calabrò",
+            "Dattilo"
+          ],
+          "G": [
+            "Dattilo"
+          ],
+          "H": [
+            "Colarusso"
+          ],
+          "I": [
+            "Allegra"
+          ],
+          "J": [
+            "Siddique"
+          ],
+          "K": [
+            "Rubino"
+          ],
+          "L": [
+            "Licordari"
+          ],
+          "M": [
+            "Vizzari"
+          ],
+          "Q": [
+            "Manganaro"
+          ],
+          "R": [
+            "Trio"
+          ],
+          "S": [
+            "Zito"
+          ],
+          "AC": [
+            "Migliorato"
+          ]
+        }
+      },
+      "2026-12-23": {
+        "dow": "Wed",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Calabrò"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "De Gregorio"
+          ],
+          "F": [
+            "Calabrò"
+          ],
+          "G": [
+            "De Gregorio"
+          ],
+          "H": [
+            "Rubino"
+          ],
+          "I": [
+            "Pugliatti"
+          ],
+          "J": [
+            "Colarusso"
+          ],
+          "K": [
+            "Trio"
+          ],
+          "M": [
+            "Vizzari"
+          ],
+          "N": [
+            "Giusti"
+          ],
+          "O": [
+            "Vizzari"
+          ],
+          "R": [
+            "Licordari"
+          ],
+          "S": [
+            "Zito"
+          ],
+          "T": [
+            "Manganaro"
+          ],
+          "V": [
+            "Allegra"
+          ],
+          "Z": [
+            "Cusmà"
+          ],
+          "AA": [
+            "Trio"
+          ],
+          "AC": [
+            "Migliorato"
+          ]
+        }
+      },
+      "2026-12-24": {
+        "dow": "Thu",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Cusmà"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Calabrò"
+          ],
+          "F": [
+            "Grimaldi",
+            "Calabrò"
+          ],
+          "G": [
+            "Pugliatti"
+          ],
+          "H": [
+            "Licordari"
+          ],
+          "I": [
+            "Cusmà"
+          ],
+          "J": [
+            "Trio"
+          ],
+          "K": [
+            "Pugliatti"
+          ],
+          "N": [
+            "Siddique"
+          ]
+        }
+      },
+      "2026-12-25": {
+        "dow": "Fri",
+        "is_holiday": true,
+        "assignments": {
+          "C": [
+            "Vizzari",
+            "Cusmà"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Grimaldi"
+          ],
+          "H": [
+            "Pugliatti"
+          ],
+          "I": [
+            "Pugliatti"
+          ],
+          "J": [
+            "Calabrò"
+          ],
+          "M": [
+            "Vizzari"
+          ],
+          "N": [
+            "Vizzari"
+          ]
+        }
+      },
+      "2026-12-26": {
+        "dow": "Sat",
+        "is_holiday": true,
+        "assignments": {
+          "C": [
+            "Trio"
+          ],
+          "D": [
+            "Manganaro"
+          ],
+          "E": [
+            "Manganaro"
+          ],
+          "H": [
+            "De Gregorio"
+          ],
+          "I": [
+            "De Gregorio"
+          ],
+          "J": [
+            "Rubino"
+          ]
+        }
+      },
+      "2026-12-27": {
+        "dow": "Sun",
+        "is_holiday": true,
+        "assignments": {
+          "C": [
+            "Dattilo"
+          ],
+          "D": [
+            "Trio"
+          ],
+          "E": [
+            "Trio"
+          ],
+          "H": [
+            "Licordari"
+          ],
+          "I": [
+            "Licordari"
+          ],
+          "J": [
+            "Migliorato"
+          ]
+        }
+      },
+      "2026-12-28": {
+        "dow": "Mon",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Grimaldi"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Dattilo"
+          ],
+          "F": [
+            "Calabrò"
+          ],
+          "G": [
+            "Dattilo"
+          ],
+          "H": [
+            "Rubino"
+          ],
+          "I": [
+            "Allegra"
+          ],
+          "J": [
+            "Giusti"
+          ],
+          "K": [
+            "Licordari"
+          ],
+          "M": [
+            "Siddique"
+          ],
+          "N": [
+            "Vizzari"
+          ],
+          "O": [
+            "Siddique"
+          ],
+          "Q": [
+            "Cusmà"
+          ],
+          "T": [
+            "Licordari"
+          ],
+          "AA": [
+            "Licordari"
+          ]
+        }
+      },
+      "2026-12-29": {
+        "dow": "Tue",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Allegra"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Allegra"
+          ],
+          "F": [
+            "Calabrò"
+          ],
+          "G": [
+            "Allegra"
+          ],
+          "H": [
+            "Migliorato"
+          ],
+          "I": [
+            "Rubino"
+          ],
+          "K": [
+            "Trio"
+          ],
+          "M": [
+            "Vizzari"
+          ],
+          "N": [
+            "Siddique"
+          ],
+          "O": [
+            "Siddique"
+          ],
+          "Q": [
+            "Licordari"
+          ],
+          "S": [
+            "Cusmà"
+          ],
+          "T": [
+            "Trio"
+          ],
+          "U": [
+            "Dattilo"
+          ]
+        }
+      },
+      "2026-12-30": {
+        "dow": "Wed",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Calabrò"
+          ],
+          "D": [
+            "Calabrò"
+          ],
+          "E": [
+            "Rubino"
+          ],
+          "F": [
+            "Calabrò",
+            "Rubino"
+          ],
+          "G": [
+            "Rubino"
+          ],
+          "H": [
+            "Trio"
+          ],
+          "I": [
+            "Dattilo"
+          ],
+          "J": [
+            "Allegra"
+          ],
+          "K": [
+            "Licordari"
+          ],
+          "M": [
+            "Siddique"
+          ],
+          "Q": [
+            "Cusmà"
+          ],
+          "T": [
+            "Licordari"
+          ],
+          "W": [
+            "Migliorato"
+          ],
+          "AA": [
+            "Licordari"
+          ]
+        }
+      },
+      "2026-12-31": {
+        "dow": "Thu",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Trio"
+          ],
+          "D": [
+            "Manganaro"
+          ],
+          "E": [
+            "Dattilo"
+          ],
+          "F": [
+            "Manganaro",
+            "Dattilo"
+          ],
+          "H": [
+            "Colarusso"
+          ],
+          "I": [
+            "Licordari"
+          ],
+          "J": [
+            "Cusmà"
+          ],
+          "N": [
+            "Siddique"
+          ],
+          "O": [
+            "Siddique"
+          ]
+        }
+      }
+    },
+    "_meta": {
+      "last_day_night_doctors": [
+        "Cusmà"
+      ],
+      "days_loaded": 31
+    }
+  },
+  "2027-01": {
+    "Dattilo": {
+      "_festivi_DE_HI": 1,
+      "_domeniche": 1,
+      "_sabati": 1,
+      "C": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      },
+      "E": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "G": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "H": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      },
+      "I": {
+        "total": 2,
+        "festivi": 1,
+        "feriali": 1
+      },
+      "J": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1,
+        "sabati": 0,
+        "domeniche": 0
+      }
+    },
+    "Licordari": {
+      "_festivi_DE_HI": 1,
+      "_domeniche": 1,
+      "_sabati": 1,
+      "D": {
+        "total": 2,
+        "festivi": 1,
+        "feriali": 1
+      },
+      "E": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      },
+      "F": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "J": {
+        "total": 2,
+        "festivi": 1,
+        "feriali": 1,
+        "sabati": 0,
+        "domeniche": 1
+      },
+      "C": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "K": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "T": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      }
+    },
+    "Zito": {
+      "_festivi_DE_HI": 1,
+      "_domeniche": 0,
+      "_sabati": 0,
+      "H": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      },
+      "I": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      },
+      "Q": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "S": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "R": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      }
+    },
+    "Crea": {
+      "_festivi_DE_HI": 0,
+      "_domeniche": 1,
+      "_sabati": 0,
+      "J": {
+        "total": 2,
+        "festivi": 2,
+        "feriali": 0,
+        "sabati": 0,
+        "domeniche": 0
+      },
+      "C": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      },
+      "E": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "G": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "I": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      }
+    },
+    "Rubino": {
+      "_festivi_DE_HI": 1,
+      "_domeniche": 1,
+      "_sabati": 1,
+      "C": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "I": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "D": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      },
+      "E": {
+        "total": 2,
+        "festivi": 1,
+        "feriali": 1
+      },
+      "H": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "G": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "K": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "T": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      }
+    },
+    "Trio": {
+      "_festivi_DE_HI": 1,
+      "_domeniche": 0,
+      "_sabati": 1,
+      "H": {
+        "total": 3,
+        "festivi": 1,
+        "feriali": 2
+      },
+      "D": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "F": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "I": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      }
+    },
+    "Colarusso": {
+      "_festivi_DE_HI": 0,
+      "_domeniche": 0,
+      "_sabati": 1,
+      "J": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1,
+        "sabati": 1,
+        "domeniche": 0
+      },
+      "C": {
+        "total": 2,
+        "festivi": 1,
+        "feriali": 1
+      },
+      "K": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "T": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "AA": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "R": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "Q": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      }
+    },
+    "Manganaro": {
+      "_festivi_DE_HI": 0,
+      "_domeniche": 0,
+      "_sabati": 0,
+      "K": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "T": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "D": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "F": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "H": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "E": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "G": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      }
+    },
+    "De Gregorio": {
+      "_festivi_DE_HI": 1,
+      "_domeniche": 0,
+      "_sabati": 0,
+      "I": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "D": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      },
+      "E": {
+        "total": 1,
+        "festivi": 1,
+        "feriali": 0
+      }
+    },
+    "Allegra": {
+      "_festivi_DE_HI": 0,
+      "_domeniche": 0,
+      "_sabati": 0,
+      "J": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1,
+        "sabati": 0,
+        "domeniche": 0
+      },
+      "AB": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      }
+    },
+    "Grimaldi": {
+      "_festivi_DE_HI": 0,
+      "_domeniche": 0,
+      "_sabati": 0,
+      "C": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "D": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "F": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      }
+    },
+    "_days": {
+      "2027-01-01": {
+        "dow": "Fri",
+        "is_holiday": true,
+        "assignments": {
+          "C": [
+            "Dattilo"
+          ],
+          "D": [
+            "Licordari"
+          ],
+          "E": [
+            "Licordari"
+          ],
+          "H": [
+            "Zito"
+          ],
+          "I": [
+            "Zito"
+          ],
+          "J": [
+            "Crea"
+          ],
+          "M": [
+            "Siddique"
+          ],
+          "N": [
+            "Siddique"
+          ],
+          "O": [
+            "Siddique"
+          ]
+        }
+      },
+      "2027-01-02": {
+        "dow": "Sat",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Rubino"
+          ],
+          "D": [
+            "Licordari"
+          ],
+          "E": [
+            "Dattilo"
+          ],
+          "F": [
+            "Licordari"
+          ],
+          "G": [
+            "Dattilo"
+          ],
+          "H": [
+            "Trio"
+          ],
+          "I": [
+            "Rubino"
+          ],
+          "J": [
+            "Colarusso"
+          ],
+          "K": [
+            "Manganaro"
+          ],
+          "T": [
+            "Manganaro"
+          ]
+        }
+      },
+      "2027-01-03": {
+        "dow": "Sun",
+        "is_holiday": true,
+        "assignments": {
+          "C": [
+            "Crea"
+          ],
+          "D": [
+            "Rubino"
+          ],
+          "E": [
+            "Rubino"
+          ],
+          "H": [
+            "Dattilo"
+          ],
+          "I": [
+            "Dattilo"
+          ],
+          "J": [
+            "Licordari"
+          ]
+        }
+      },
+      "2027-01-04": {
+        "dow": "Mon",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Colarusso"
+          ],
+          "D": [
+            "Manganaro"
+          ],
+          "E": [
+            "Crea"
+          ],
+          "F": [
+            "Manganaro"
+          ],
+          "G": [
+            "Crea"
+          ],
+          "H": [
+            "Rubino"
+          ],
+          "I": [
+            "De Gregorio"
+          ],
+          "J": [
+            "Dattilo"
+          ],
+          "K": [
+            "Colarusso"
+          ],
+          "Q": [
+            "Zito"
+          ],
+          "T": [
+            "Colarusso"
+          ],
+          "AA": [
+            "Colarusso"
+          ]
+        }
+      },
+      "2027-01-05": {
+        "dow": "Tue",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Licordari"
+          ],
+          "D": [
+            "Trio"
+          ],
+          "E": [
+            "Rubino"
+          ],
+          "F": [
+            "Trio"
+          ],
+          "G": [
+            "Rubino"
+          ],
+          "H": [
+            "Manganaro"
+          ],
+          "I": [
+            "Crea"
+          ],
+          "J": [
+            "Allegra"
+          ],
+          "K": [
+            "Licordari"
+          ],
+          "R": [
+            "Colarusso"
+          ],
+          "S": [
+            "Zito"
+          ],
+          "T": [
+            "Licordari"
+          ]
+        }
+      },
+      "2027-01-06": {
+        "dow": "Wed",
+        "is_holiday": true,
+        "assignments": {
+          "C": [
+            "Colarusso"
+          ],
+          "D": [
+            "De Gregorio"
+          ],
+          "E": [
+            "De Gregorio"
+          ],
+          "H": [
+            "Trio"
+          ],
+          "I": [
+            "Trio"
+          ],
+          "J": [
+            "Crea"
+          ]
+        }
+      },
+      "2027-01-07": {
+        "dow": "Thu",
+        "is_holiday": false,
+        "assignments": {
+          "C": [
+            "Grimaldi"
+          ],
+          "D": [
+            "Grimaldi"
+          ],
+          "E": [
+            "Manganaro"
+          ],
+          "F": [
+            "Grimaldi"
+          ],
+          "G": [
+            "Manganaro"
+          ],
+          "H": [
+            "Trio"
+          ],
+          "I": [
+            "Dattilo"
+          ],
+          "J": [
+            "Licordari"
+          ],
+          "K": [
+            "Rubino"
+          ],
+          "Q": [
+            "Colarusso"
+          ],
+          "R": [
+            "Zito"
+          ],
+          "T": [
+            "Rubino"
+          ],
+          "AB": [
+            "Allegra"
+          ]
+        }
+      }
+    },
+    "_meta": {
+      "last_day_night_doctors": [
+        "Licordari"
+      ],
+      "days_loaded": 7
+    }
   }
 }
