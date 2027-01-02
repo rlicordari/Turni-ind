@@ -6809,9 +6809,9 @@
         "feriali": 1
       },
       "J": {
-        "total": 2,
+        "total": 1,
         "festivi": 1,
-        "feriali": 1,
+        "feriali": 0,
         "sabati": 0,
         "domeniche": 1
       },
@@ -6826,6 +6826,11 @@
         "feriali": 1
       },
       "T": {
+        "total": 1,
+        "festivi": 0,
+        "feriali": 1
+      },
+      "H": {
         "total": 1,
         "festivi": 0,
         "feriali": 1
@@ -6943,9 +6948,9 @@
       "_domeniche": 0,
       "_sabati": 1,
       "H": {
-        "total": 3,
+        "total": 2,
         "festivi": 1,
-        "feriali": 2
+        "feriali": 1
       },
       "D": {
         "total": 1,
@@ -7324,13 +7329,10 @@
             "Manganaro"
           ],
           "H": [
-            "Trio"
+            "Licordari"
           ],
           "I": [
             "Dattilo"
-          ],
-          "J": [
-            "Licordari"
           ],
           "K": [
             "Rubino"
@@ -7351,9 +7353,7 @@
       }
     },
     "_meta": {
-      "last_day_night_doctors": [
-        "Licordari"
-      ],
+      "last_day_night_doctors": [],
       "days_loaded": 7
     }
   }
